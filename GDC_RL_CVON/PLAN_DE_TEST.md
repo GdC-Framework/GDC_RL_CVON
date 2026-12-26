@@ -2,6 +2,8 @@
 
 Le pont *GDC RL-CVON* remplace *AFI CVON-RL COMMUNITY Compat* (`66E2C8C95CD0EF22`). Il faut le publier avant de pouvoir le tester à plusieurs, puis le tester sur le serveur avant de le mettre dans toutes les missions.
 
+Les outils cités (`Tools/...`) et le skill sont dans le dépôt GDC_AR_Mods.
+
 ## Déjà vérifié par le test automatique
 
 Le test `RLCVON` de `Tools/MissionTests` (serveur dédié et 2 clients sur Arland, environ 6 min, sans TeamSpeak) lit ce que CVON enverrait au plugin. Il passe avec CVON 3.2.4 (19/11/2026) :
