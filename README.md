@@ -4,7 +4,7 @@ Bridge between Reforger Lobby Community and Coalition VON, for the missions stil
 
 - [Test plan](GDC_RL_CVON/PLAN_DE_TEST.md) (French)
 - [Changelog](CHANGELOG.md): versions published on the Workshop
-- [Backlog](https://github.com/GdC-Framework/GDC_AR_Mods/blob/main/BACKLOG.md): work to do, shared by the GDC mods (French)
+- [Backlog](https://github.com/GdC-Framework/GDC_AR_Mods/blob/main/BACKLOG.md): work to do, shared by the GDC mods
 - [Licensing](LICENSING.md): APL-SA and the exceptions
 
 The tools to test and publish it are in [GDC_AR_Mods](https://github.com/GdC-Framework/GDC_AR_Mods): clone both in the same parent folder.
